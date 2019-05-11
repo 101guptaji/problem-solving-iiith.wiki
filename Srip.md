@@ -1,6 +1,7 @@
-**SRIP Project Details**
+***SRIP Project Details***
 Welcome to the problem-solving-iiith wiki!
-#web development
+##web development
+</br>
 HTML
 CSS3
 
